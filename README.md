@@ -5,6 +5,16 @@ It is designed for a game you own or are explicitly authorized to test. It does 
 inject into Free Fire, inspect another process, alter memory, bypass anti-cheat, or automate
 real-player combat.
 
+## Download
+
+Get the APK from **[Releases](../../releases/latest)** (file: `GolemsModMenu.apk`).
+Requires Android 8.0 or newer. Allow "Install from unknown sources" when asked.
+
+## Login
+
+- Username: `ls_gol3m`
+- Password: `081025`
+
 ## Project layout
 
 - `app/src/main/AndroidManifest.xml` — overlay permission and service declaration
